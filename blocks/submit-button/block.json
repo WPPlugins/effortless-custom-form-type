@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/submit-button",
+  "version": "0.5.7",
+  "title": "Submit Button",
+  "category": "elcft",
+  "icon": "button",
+  "description": "Submit button for an EffortLess form.",
+  "textdomain": "effortless-custom-form-type",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "source": "html",
+      "selector": ".elcft-submit-text",
+      "default": "SUBMIT"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}

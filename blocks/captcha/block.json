@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/captcha",
+  "version": "0.5.7",
+  "title": "Arithmetic CAPTCHA",
+  "category": "elcft",
+  "icon": "shield",
+  "description": "Simple server-verified arithmetic CAPTCHA for EffortLess forms.",
+  "textdomain": "effortless-custom-form-type",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Security check"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "Answer"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/form",
+  "version": "0.5.7",
+  "title": "EffortLess Form",
+  "category": "elcft",
+  "icon": "feedback",
+  "description": "Insert a reusable translated EffortLess form post.",
+  "textdomain": "effortless-custom-form-type",
+  "attributes": {
+    "formSlug": {
+      "type": "string",
+      "default": ""
+    },
+    "popup": {
+      "type": "boolean",
+      "default": true
+    },
+    "trigger": {
+      "type": "string",
+      "default": ""
+    },
+    "closeAfter": {
+      "type": "number",
+      "default": 4
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js"
+}

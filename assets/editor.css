@@ -1,0 +1,132 @@
+/* EffortLess Custom Form Type — Gutenberg editor previews */
+
+.wp-block-elcft-form.elcft-form-selector .components-placeholder {
+	min-height: 150px;
+}
+
+.elcft-form-selection-summary {
+	margin: 12px 0 0;
+	font-size: 13px;
+	color: #646970;
+}
+
+.wp-block-elcft-email-field.elcft-email-field input[type="email"] {
+	width: 100%;
+	padding: 14px 16px;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	color: #1e1e1e;
+	font: inherit;
+}
+
+.wp-block-elcft-submit-button.elcft-submit-wrap .elcft-submit-editor-preview {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	padding: 13px 18px;
+	border-radius: 8px;
+	background: #ffaa29;
+	color: #090909;
+	font-weight: 800;
+	letter-spacing: .04em;
+}
+
+.wp-block-elcft-submit-button .elcft-submit-text {
+	min-width: 20px;
+}
+
+
+.wp-block-elcft-field-row.elcft-email-row {
+	display: flex;
+	align-items: stretch;
+	gap: 6px;
+	padding: 6px;
+	border: 1px solid rgba(255,170,41,.30);
+	border-radius: 12px;
+	background: #111;
+}
+
+.wp-block-elcft-field-row.elcft-email-row > .block-editor-inner-blocks,
+.wp-block-elcft-field-row.elcft-email-row > .block-editor-inner-blocks > .block-editor-block-list__layout {
+	width: 100%;
+}
+
+.wp-block-elcft-field-row.elcft-email-row > .block-editor-inner-blocks > .block-editor-block-list__layout {
+	display: flex;
+	align-items: stretch;
+	gap: 6px;
+}
+
+.wp-block-elcft-field-row .wp-block-elcft-email-field {
+	flex: 1 1 auto;
+}
+
+.wp-block-elcft-field-row .wp-block-elcft-submit-button {
+	flex: 0 0 auto;
+}
+
+
+.wp-block-elcft-captcha.elcft-captcha-editor {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: fit-content;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.wp-block-elcft-captcha .elcft-captcha-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+}
+
+.wp-block-elcft-captcha .elcft-captcha-prefix {
+	color: #646970;
+}
+
+.wp-block-elcft-captcha .elcft-captcha-question {
+	font-weight: 700;
+}
+
+.wp-block-elcft-captcha .elcft-captcha-input {
+	width: 72px;
+	padding: 8px 10px;
+	border: 1px solid #8c8f94;
+	border-radius: 6px;
+}
+
+
+.wp-block-elcft-field.elcft-field {
+	margin: 0 0 14px;
+}
+
+.wp-block-elcft-field .elcft-label {
+	display: block;
+	margin: 0 0 6px;
+	font-weight: 600;
+}
+
+.wp-block-elcft-field input[type="text"],
+.wp-block-elcft-field input[type="file"],
+.wp-block-elcft-field textarea,
+.wp-block-elcft-field select {
+	width: 100%;
+}
+
+.wp-block-elcft-field .elcft-choice {
+	display: flex;
+	gap: 8px;
+	margin: 0 0 6px;
+}
+
+.wp-block-elcft-field .elcft-help {
+	margin: 4px 0 0;
+	font-size: 12px;
+	opacity: .7;
+}

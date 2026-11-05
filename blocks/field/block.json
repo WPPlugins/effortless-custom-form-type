@@ -1,0 +1,277 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/field",
+  "version": "0.5.7",
+  "title": "Form Field",
+  "category": "elcft",
+  "icon": "forms",
+  "description": "A form field: text, textarea, email, phone, URL, number, date, time, dropdown, radio buttons, checkboxes, file upload or hidden value.",
+  "textdomain": "effortless-custom-form-type",
+  "attributes": {
+    "fieldType": {
+      "type": "string",
+      "default": "text"
+    },
+    "label": {
+      "type": "string",
+      "default": "Your name"
+    },
+    "name": {
+      "type": "string",
+      "default": "your_name"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "helpText": {
+      "type": "string",
+      "default": ""
+    },
+    "defaultValue": {
+      "type": "string",
+      "default": ""
+    },
+    "required": {
+      "type": "boolean",
+      "default": false
+    },
+    "options": {
+      "type": "string",
+      "default": ""
+    },
+    "maxLength": {
+      "type": "number",
+      "default": 0
+    },
+    "min": {
+      "type": "string",
+      "default": ""
+    },
+    "max": {
+      "type": "string",
+      "default": ""
+    },
+    "width": {
+      "type": "string",
+      "default": "full"
+    }
+  },
+  "supports": {
+    "html": false,
+    "multiple": true
+  },
+  "variations": [
+    {
+      "name": "text",
+      "title": "Text",
+      "icon": "editor-textcolor",
+      "attributes": {
+        "fieldType": "text"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ],
+      "isDefault": true
+    },
+    {
+      "name": "textarea",
+      "title": "Message (textarea)",
+      "icon": "text-page",
+      "attributes": {
+        "fieldType": "textarea",
+        "label": "Message",
+        "name": "message"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "email",
+      "title": "Email (any)",
+      "icon": "email",
+      "attributes": {
+        "fieldType": "email",
+        "label": "Email address",
+        "name": "email_address"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "tel",
+      "title": "Phone",
+      "icon": "phone",
+      "attributes": {
+        "fieldType": "tel",
+        "label": "Phone",
+        "name": "phone"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "url",
+      "title": "Website URL",
+      "icon": "admin-links",
+      "attributes": {
+        "fieldType": "url",
+        "label": "Website",
+        "name": "website_url"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "number",
+      "title": "Number",
+      "icon": "calculator",
+      "attributes": {
+        "fieldType": "number",
+        "label": "Number",
+        "name": "number"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "date",
+      "title": "Date",
+      "icon": "calendar-alt",
+      "attributes": {
+        "fieldType": "date",
+        "label": "Date",
+        "name": "date"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "time",
+      "title": "Time",
+      "icon": "clock",
+      "attributes": {
+        "fieldType": "time",
+        "label": "Time",
+        "name": "time"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "select",
+      "title": "Dropdown",
+      "icon": "arrow-down-alt2",
+      "attributes": {
+        "fieldType": "select",
+        "label": "Choose one",
+        "name": "choice",
+        "options": "Option 1\nOption 2\nOption 3"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "radio",
+      "title": "Radio buttons",
+      "icon": "marker",
+      "attributes": {
+        "fieldType": "radio",
+        "label": "Choose one",
+        "name": "choice",
+        "options": "Option 1\nOption 2\nOption 3"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "title": "Checkboxes / consent",
+      "icon": "yes",
+      "attributes": {
+        "fieldType": "checkbox",
+        "label": "I agree to the privacy policy",
+        "name": "consent"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "file",
+      "title": "File upload",
+      "icon": "media-default",
+      "attributes": {
+        "fieldType": "file",
+        "label": "Attachment",
+        "name": "attachment"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    },
+    {
+      "name": "hidden",
+      "title": "Hidden value",
+      "icon": "hidden",
+      "attributes": {
+        "fieldType": "hidden",
+        "label": "Hidden",
+        "name": "hidden_value"
+      },
+      "scope": [
+        "inserter"
+      ],
+      "isActive": [
+        "fieldType"
+      ]
+    }
+  ],
+  "editorScript": "file:./index.js"
+}

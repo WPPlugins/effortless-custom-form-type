@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/field-row",
+  "version": "0.5.7",
+  "title": "Form Row",
+  "category": "elcft",
+  "icon": "columns",
+  "description": "Responsive row for EffortLess form fields and buttons.",
+  "textdomain": "effortless-custom-form-type",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}

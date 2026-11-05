@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "elcft/email-field",
+  "version": "0.5.7",
+  "title": "Email Field",
+  "category": "elcft",
+  "icon": "email",
+  "description": "Required email field for an EffortLess form.",
+  "textdomain": "effortless-custom-form-type",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "source": "attribute",
+      "selector": "input",
+      "attribute": "aria-label",
+      "default": "Email address"
+    },
+    "placeholder": {
+      "type": "string",
+      "source": "attribute",
+      "selector": "input",
+      "attribute": "placeholder",
+      "default": "you@example.com"
+    },
+    "required": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}
