@@ -3,8 +3,8 @@ Contributors: domclic
 Donate link: https://id7.dev/donate/?plugin=effortless-custom-form-type
 Tags: form, contact form, email, block, popup
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 0.5.9
+Tested up to: 7.2
+Stable tag: 0.5.11
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -107,6 +107,12 @@ No. See the External services section.
 The plugin does not connect to any external service. Form submissions are sent through the site's own `wp_mail()` configuration; if a mail plugin on the site relays mail to a third-party provider, that plugin's documentation applies.
 
 == Changelog ==
+
+= 0.5.11 =
+* Change: tested against WordPress 7.2 and the "Tested up to" header updated to 7.2. No functional changes.
+
+= 0.5.10 =
+* Change: reviewed against the WordPress 7.2 media changes (client-side image upload processing, cross-origin isolation, animated sub-sizes). No functional changes were needed.
 
 = 0.5.9 =
 * Removed: the bundled translation files (`/languages`) and the code that loaded them. Translations are delivered through translate.wordpress.org language packs.
