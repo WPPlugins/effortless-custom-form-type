@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EffortLess Custom Form Type
  * Description: Stores each contact form as a custom post type edited with blocks, shows it inline or in a popup, submits it by AJAX and sends the result with wp_mail().
- * Version: 0.5.11
+ * Version: 0.5.12
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: domclic
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ELCFT_VERSION', '0.5.11' );
+define( 'ELCFT_VERSION', '0.5.12' );
 define( 'ELCFT_FILE', __FILE__ );
 
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-donate-notice.php';
