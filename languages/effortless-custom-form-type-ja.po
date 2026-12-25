@@ -1,0 +1,730 @@
+# Translation of EffortLess Custom Form Type
+msgid ""
+msgstr ""
+"Project-Id-Version: EffortLess Custom Form Type 0.5.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/effortless-custom-form-type\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-10-20 00:00+0000\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: effortless-custom-form-type\n"
+
+#. translators: %d: number of saved entries.
+#: includes/class-elcft-custom-form-type.php:870
+msgid "%d saved entry."
+msgid_plural "%d saved entries."
+msgstr[0] "保存済みの送信データ: %d 件。"
+
+#: blocks/field/index.js:104
+msgid "(no label)"
+msgstr "（ラベルなし）"
+
+#: blocks/form/index.js:97
+msgid "0 keeps the popup open. The form stays locked after a successful submission."
+msgstr "0 にするとポップアップは開いたままになります。送信成功後もフォームはロックされたままです。"
+
+#: blocks/email-field/index.js:30
+msgid "Accessible label"
+msgstr "アクセシビリティ用ラベル"
+
+#: includes/class-elcft-entries.php:140
+msgid "Actions"
+msgstr "操作"
+
+#: includes/class-elcft-custom-form-type.php:60
+msgid "Add Form"
+msgstr "フォームを追加"
+
+#: includes/class-elcft-custom-form-type.php:61
+msgid "Add New Form"
+msgstr "新規フォームを追加"
+
+#: includes/class-elcft-entries.php:284
+msgid "All forms"
+msgstr "すべてのフォーム"
+
+#: includes/class-elcft-custom-form-type.php:563 includes/class-elcft-custom-form-type.php:582 includes/class-elcft-custom-form-type.php:602
+msgid "Answer"
+msgstr "回答"
+
+#: blocks/captcha/index.js:39
+msgid "Answer placeholder"
+msgstr "回答のプレースホルダー"
+
+#: includes/class-elcft-custom-form-type.php:925
+msgid "Auto-reply message"
+msgstr "自動返信のメッセージ"
+
+#: includes/class-elcft-custom-form-type.php:921
+msgid "Auto-reply subject"
+msgstr "自動返信の件名"
+
+#: blocks/submit-button/index.js:30
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: blocks/captcha/index.js:26
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: blocks/field/index.js:21
+msgid "Checkboxes / consent"
+msgstr "チェックボックス / 同意"
+
+#: blocks/form/index.js:125
+msgid "Choose the form to display"
+msgstr "表示するフォームを選択"
+
+#: includes/class-elcft-custom-form-type.php:331
+msgid "Close"
+msgstr "閉じる"
+
+#: blocks/form/index.js:96
+msgid "Close after success (seconds)"
+msgstr "送信成功後に閉じる（秒）"
+
+#: includes/class-elcft-entries.php:197
+msgid "Could not be sent. The entry was saved."
+msgstr "送信できませんでした。送信データは保存されています。"
+
+#: blocks/field/index.js:17 includes/class-elcft-entries.php:169 includes/class-elcft-entries.php:215
+msgid "Date"
+msgstr "日付"
+
+#. translators: %s: date and time.
+#: includes/class-elcft-custom-form-type.php:1219
+msgid "Date: %s\n"
+msgstr "日付: %s\n"
+
+#: blocks/field/index.js:89
+msgid "Default value"
+msgstr "既定値"
+
+#: includes/class-elcft-entries.php:153
+msgid "Delete permanently"
+msgstr "完全に削除"
+
+#: blocks/field/index.js:86
+msgid "Details"
+msgstr "詳細"
+
+#: blocks/field/index.js:19
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: includes/class-elcft-custom-form-type.php:62
+msgid "Edit Form"
+msgstr "フォームを編集"
+
+#: includes/class-elcft-custom-form-type.php:121
+msgid "EffortLess"
+msgstr "EffortLess"
+
+#: blocks/form/index.js:111 blocks/form/index.js:115 blocks/form/index.js:121
+msgid "EffortLess Form"
+msgstr "EffortLess フォーム"
+
+#: blocks/field/index.js:13 includes/class-elcft-entries.php:214
+msgid "Email"
+msgstr "メール"
+
+#: includes/class-elcft-custom-form-type.php:516 includes/class-elcft-fields.php:195 includes/class-elcft-fields.php:237
+msgid "Email address"
+msgstr "メールアドレス"
+
+#: blocks/email-field/index.js:26
+msgid "Email field"
+msgstr "メールフィールド"
+
+#: includes/class-elcft-custom-form-type.php:853
+msgid "Email subject"
+msgstr "メールの件名"
+
+#: includes/class-elcft-entries.php:65 includes/class-elcft-entries.php:70
+msgid "Entries"
+msgstr "送信データ"
+
+#: includes/class-elcft-entries.php:66 includes/class-elcft-entries.php:67 includes/class-elcft-entries.php:212
+msgid "Entry"
+msgstr "送信データ"
+
+#: includes/class-elcft-custom-form-type.php:886 includes/class-elcft-entries.php:293
+msgid "Export CSV"
+msgstr "CSV をエクスポート"
+
+#: includes/class-elcft-custom-form-type.php:1305
+msgid "Fallback shortcode"
+msgstr "代替ショートコード"
+
+#: blocks/field/index.js:73
+msgid "Field"
+msgstr "フィールド"
+
+#: blocks/field/index.js:77
+msgid "Field key"
+msgstr "フィールドキー"
+
+#: includes/class-elcft-custom-form-type.php:857
+msgid "Field values can be inserted with {field_name}."
+msgstr "{field_name} でフィールドの値を挿入できます。"
+
+#: blocks/field/index.js:22
+msgid "File upload"
+msgstr "ファイルアップロード"
+
+#: includes/class-elcft-entries.php:283
+msgid "Filter by form"
+msgstr "フォームで絞り込み"
+
+#: blocks/form/index.js:67 includes/class-elcft-custom-form-type.php:59 includes/class-elcft-entries.php:168 includes/class-elcft-entries.php:213
+msgid "Form"
+msgstr "フォーム"
+
+#: includes/class-elcft-custom-form-type.php:812
+msgid "Form delivery"
+msgstr "フォームの送信先"
+
+#: includes/class-elcft-entries.php:475 includes/class-elcft-entries.php:505 includes/class-elcft-entries.php:525
+msgid "Form entries"
+msgstr "フォームの送信データ"
+
+#: includes/class-elcft-custom-form-type.php:289 includes/class-elcft-custom-form-type.php:1045
+msgid "Form not found."
+msgstr "フォームが見つかりません。"
+
+#: blocks/form/index.js:63
+msgid "Form settings"
+msgstr "フォーム設定"
+
+#. translators: %s: form title.
+#: includes/class-elcft-custom-form-type.php:1206
+msgid ""
+"Form: %s\n"
+"\n"
+msgstr ""
+"フォーム: %s\n"
+"\n"
+
+#: includes/class-elcft-custom-form-type.php:58 includes/class-elcft-custom-form-type.php:68
+msgid "Forms"
+msgstr "フォーム"
+
+#: blocks/field/index.js:81
+msgid "Full"
+msgstr "全幅"
+
+#: includes/class-elcft-custom-form-type.php:940
+msgid "Gutenberg:"
+msgstr "Gutenberg:"
+
+#: blocks/field/index.js:81
+msgid "Half (two columns)"
+msgstr "半分（2 列）"
+
+#: blocks/field/index.js:91
+msgid "Help text"
+msgstr "ヘルプテキスト"
+
+#: blocks/field/index.js:23
+msgid "Hidden value"
+msgstr "非表示の値"
+
+#: blocks/field/index.js:108
+msgid "Hidden value:"
+msgstr "非表示の値:"
+
+#: includes/class-elcft-custom-form-type.php:814
+msgid "How to use"
+msgstr "使い方"
+
+#: blocks/form/index.js:136
+msgid "Inline"
+msgstr "インライン"
+
+#: includes/class-elcft-custom-form-type.php:941
+msgid "Insert the “EffortLess Form” block on a page and choose this form."
+msgstr "ページに「EffortLess フォーム」ブロックを挿入し、このフォームを選択します。"
+
+#: includes/class-elcft-custom-form-type.php:942
+msgid "Inside this form post, add Form Field blocks (text, email, phone, message, choices, file upload and more), then a Submit Button. An Arithmetic CAPTCHA block is optional."
+msgstr "このフォーム投稿内に、フォームフィールドブロック（テキスト、メール、電話、メッセージ、選択肢、ファイルアップロードなど）を追加し、続けて送信ボタンを追加します。計算式 CAPTCHA ブロックは任意です。"
+
+#: blocks/field/index.js:76 blocks/captcha/index.js:30
+msgid "Label"
+msgstr "ラベル"
+
+#. translators: %s: locale code.
+#: includes/class-elcft-custom-form-type.php:1209
+msgid "Language: %s\n"
+msgstr "言語: %s\n"
+
+#: blocks/form/index.js:87
+msgid "Leave empty to use the translated form excerpt."
+msgstr "空欄の場合は、翻訳済みのフォームの抜粋が使われます。"
+
+#: blocks/field/index.js:99
+msgid "Maximum"
+msgstr "最大値"
+
+#: blocks/field/index.js:95
+msgid "Maximum length (0 = default)"
+msgstr "最大文字数（0 = 既定）"
+
+#: blocks/field/index.js:12
+msgid "Message (textarea)"
+msgstr "メッセージ（テキストエリア）"
+
+#: includes/class-elcft-custom-form-type.php:813
+msgid "Messages and auto-reply"
+msgstr "メッセージと自動返信"
+
+#: blocks/field/index.js:97
+msgid "Minimum"
+msgstr "最小値"
+
+#: includes/class-elcft-custom-form-type.php:63
+msgid "New Form"
+msgstr "新規フォーム"
+
+#: includes/class-elcft-custom-form-type.php:854
+msgid "New form submission"
+msgstr "フォームの新規送信"
+
+#. translators: %s: form title
+#: includes/class-elcft-custom-form-type.php:1199
+msgid "New form submission: %s"
+msgstr "フォームの新規送信: %s"
+
+#. translators: %s: site name.
+#: includes/class-elcft-custom-form-type.php:1204
+msgid ""
+"New submission from %s\n"
+"\n"
+msgstr ""
+"%s からの新しい送信\n"
+"\n"
+
+#: includes/class-elcft-entries.php:69
+msgid "No entries found."
+msgstr "送信データが見つかりません。"
+
+#: includes/class-elcft-custom-form-type.php:67
+msgid "No forms found in Trash."
+msgstr "ゴミ箱にフォームはありません。"
+
+#: includes/class-elcft-custom-form-type.php:66
+msgid "No forms found."
+msgstr "フォームが見つかりません。"
+
+#: blocks/form/index.js:116
+msgid "No published forms were found. Create a Form post first."
+msgstr "公開済みのフォームが見つかりません。先にフォーム投稿を作成してください。"
+
+#: includes/class-elcft-entries.php:197
+msgid "Notification email"
+msgstr "通知メール"
+
+#: blocks/field/index.js:16
+msgid "Number"
+msgstr "数値"
+
+#: blocks/field/index.js:93
+msgid "One per line. Use value|Label to show a different text. A checkbox without options is a single consent box."
+msgstr "1 行に 1 つずつ入力します。値|ラベル の形式で別の表示テキストを指定できます。選択肢のないチェックボックスは単一の同意ボックスになります。"
+
+#: blocks/form/index.js:77
+msgid "Open as popup"
+msgstr "ポップアップで開く"
+
+#: includes/class-elcft-custom-form-type.php:307
+msgid "Open form"
+msgstr "フォームを開く"
+
+#: blocks/field/index.js:93
+msgid "Options"
+msgstr "選択肢"
+
+#: blocks/field/index.js:14
+msgid "Phone"
+msgstr "電話"
+
+#: blocks/field/index.js:87 blocks/email-field/index.js:39
+msgid "Placeholder"
+msgstr "プレースホルダー"
+
+#: includes/class-elcft-custom-form-type.php:928
+msgid "Placeholders: {field_name} for any field key, {all_fields} for a summary of the submission, {form} and {site}."
+msgstr "プレースホルダー: {field_name}（任意のフィールドキー）、{all_fields}（送信内容の要約）、{form}、{site}。"
+
+#: includes/class-elcft-custom-form-type.php:1126
+msgid "Please wait a moment before submitting again."
+msgstr "しばらく待ってから再送信してください。"
+
+#: blocks/form/index.js:136
+msgid "Popup"
+msgstr "ポップアップ"
+
+#: blocks/field/index.js:20
+msgid "Radio buttons"
+msgstr "ラジオボタン"
+
+#: includes/class-elcft-custom-form-type.php:846
+msgid "Recipient email"
+msgstr "宛先メールアドレス"
+
+#: includes/class-elcft-custom-form-type.php:909
+msgid "Redirect after success (optional)"
+msgstr "送信成功後のリダイレクト（任意）"
+
+#: blocks/field/index.js:79 blocks/email-field/index.js:48
+msgid "Required"
+msgstr "必須"
+
+#: includes/class-elcft-custom-form-type.php:75
+msgid "Reusable translatable custom forms rendered with a shortcode."
+msgstr "ショートコードで表示する、再利用・翻訳可能なカスタムフォームです。"
+
+#: includes/class-elcft-custom-form-type.php:862
+msgid "Save submissions in the database (Forms > Entries)"
+msgstr "送信内容をデータベースに保存する（フォーム > 送信データ）"
+
+#: includes/class-elcft-custom-form-type.php:65
+msgid "Search Forms"
+msgstr "フォームを検索"
+
+#: includes/class-elcft-entries.php:68
+msgid "Search entries"
+msgstr "送信データを検索"
+
+#: includes/class-elcft-custom-form-type.php:559 includes/class-elcft-custom-form-type.php:581 includes/class-elcft-custom-form-type.php:601
+msgid "Security check"
+msgstr "セキュリティチェック"
+
+#: includes/class-elcft-custom-form-type.php:1050
+msgid "Security check failed. Please refresh the page."
+msgstr "セキュリティチェックに失敗しました。ページを再読み込みしてください。"
+
+#: blocks/form/index.js:36
+msgid "Select a form…"
+msgstr "フォームを選択…"
+
+#: blocks/form/index.js:135
+msgid "Selected:"
+msgstr "選択中:"
+
+#: blocks/field/index.js:112 includes/class-elcft-fields.php:301
+msgid "Select…"
+msgstr "選択…"
+
+#: includes/class-elcft-custom-form-type.php:916
+msgid "Send an auto-reply to the visitor"
+msgstr "訪問者に自動返信を送る"
+
+#: includes/class-elcft-custom-form-type.php:254
+msgid "Sending…"
+msgstr "送信中…"
+
+#: includes/class-elcft-entries.php:193
+msgid "Sent from"
+msgstr "送信元ページ"
+
+#: includes/class-elcft-custom-form-type.php:919
+msgid "Sent to the first Email field of the form, only when the visitor filled it in. Off by default."
+msgstr "フォームの最初のメールフィールドに送信されます。訪問者が入力した場合のみ送られます。初期設定ではオフです。"
+
+#: includes/class-elcft-custom-form-type.php:255
+msgid "Sent ✓"
+msgstr "送信済み ✓"
+
+#: includes/class-elcft-custom-form-type.php:850
+msgid "Separate several addresses with commas. Leave empty to use this site’s administrator email."
+msgstr "複数のアドレスはカンマで区切ります。空欄の場合はこのサイトの管理者メールアドレスを使用します。"
+
+#: includes/class-elcft-custom-form-type.php:944
+msgid "Shortcode fallback:"
+msgstr "代替ショートコード:"
+
+#. translators: %d: site ID.
+#: includes/class-elcft-custom-form-type.php:1211
+msgid "Site ID: %d\n"
+msgstr "サイト ID: %d\n"
+
+#. translators: %s: site URL.
+#: includes/class-elcft-custom-form-type.php:1213
+msgid "Site: %s\n"
+msgstr "サイト: %s\n"
+
+#: includes/class-elcft-custom-form-type.php:253
+msgid "Something went wrong. Please try again."
+msgstr "問題が発生しました。もう一度お試しください。"
+
+#. translators: %s: page URL.
+#: includes/class-elcft-custom-form-type.php:1216
+msgid "Source: %s\n"
+msgstr "送信元: %s\n"
+
+#: includes/class-elcft-entries.php:139
+msgid "Submission"
+msgstr "送信内容"
+
+#: blocks/submit-button/index.js:54 includes/class-elcft-custom-form-type.php:790
+msgid "Submit"
+msgstr "送信"
+
+#: blocks/submit-button/index.js:26
+msgid "Submit button"
+msgstr "送信ボタン"
+
+#: includes/class-elcft-custom-form-type.php:905
+msgid "Success message"
+msgstr "成功メッセージ"
+
+#: blocks/field/index.js:11
+msgid "Text"
+msgstr "テキスト"
+
+#: includes/class-elcft-custom-form-type.php:906 includes/class-elcft-custom-form-type.php:1055
+msgid "Thank you. Your submission was received."
+msgstr "ありがとうございます。送信を受け付けました。"
+
+#: includes/class-elcft-custom-form-type.php:1260
+msgid "The message could not be sent. Please try again."
+msgstr "メッセージを送信できませんでした。もう一度お試しください。"
+
+#: includes/class-elcft-custom-form-type.php:1069
+msgid "The security answer is incorrect. Please try again."
+msgstr "セキュリティの回答が正しくありません。もう一度お試しください。"
+
+#: includes/class-elcft-custom-form-type.php:1038
+msgid "The upload is too large. Please send a smaller file."
+msgstr "アップロードが大きすぎます。より小さいファイルを送信してください。"
+
+#: includes/class-elcft-custom-form-type.php:1075
+msgid "This form has no fields."
+msgstr "このフォームにはフィールドがありません。"
+
+#: blocks/field/index.js:18
+msgid "Time"
+msgstr "時刻"
+
+#: blocks/form/index.js:86
+msgid "Trigger label override"
+msgstr "トリガーラベルの上書き"
+
+#: blocks/field/index.js:74
+msgid "Type"
+msgstr "タイプ"
+
+#: blocks/field/index.js:77
+msgid "Unique within the form. Letters, numbers and underscores. Used in emails as {key}."
+msgstr "フォーム内で一意にします。英字、数字、アンダースコアが使えます。メールでは {key} として使用します。"
+
+#: blocks/field/index.js:89
+msgid "Value"
+msgstr "値"
+
+#: includes/class-elcft-custom-form-type.php:884
+msgid "View"
+msgstr "表示"
+
+#: includes/class-elcft-custom-form-type.php:64
+msgid "View Form"
+msgstr "フォームを表示"
+
+#. translators: %s: form title.
+#: includes/class-elcft-custom-form-type.php:1271
+msgid "We received your message: %s"
+msgstr "メッセージを受け付けました: %s"
+
+#: includes/class-elcft-custom-form-type.php:353
+msgid "Website"
+msgstr "ウェブサイト"
+
+#: blocks/field/index.js:15
+msgid "Website URL"
+msgstr "ウェブサイト URL"
+
+#: blocks/field/index.js:81
+msgid "Width"
+msgstr "幅"
+
+#: includes/class-elcft-fields.php:643
+msgid "Yes"
+msgstr "はい"
+
+#: includes/class-elcft-entries.php:372
+msgid "You are not allowed to export entries."
+msgstr "送信データをエクスポートする権限がありません。"
+
+#: blocks/form/index.js:137
+msgid "close:"
+msgstr "閉じる:"
+
+#. translators: %s: maximum size such as 5 MB.
+#: includes/class-elcft-fields.php:538
+msgid "the file is larger than %s."
+msgstr "ファイルが %s を超えています。"
+
+#: includes/class-elcft-fields.php:525
+msgid "the file is too large for this server."
+msgstr "ファイルがこのサーバーの許容サイズを超えています。"
+
+#: includes/class-elcft-fields.php:529 includes/class-elcft-fields.php:533
+msgid "the upload failed."
+msgstr "アップロードに失敗しました。"
+
+#: includes/class-elcft-fields.php:545
+msgid "this file type is not allowed."
+msgstr "このファイル形式は許可されていません。"
+
+#. translators: 1: field label, 2: character limit.
+#: includes/class-elcft-fields.php:448
+msgid "“%1$s” must be at most %2$d characters."
+msgstr "「%1$s」は %2$d 文字以内で入力してください。"
+
+#. translators: %s: field label.
+#: includes/class-elcft-fields.php:399
+msgid "“%s” is not valid."
+msgstr "「%s」が正しくありません。"
+
+#. translators: %s: field label.
+#: includes/class-elcft-fields.php:323 includes/class-elcft-fields.php:397
+msgid "“%s” is required."
+msgstr "「%s」は必須です。"
+
+#: effortless-custom-form-type.php
+msgctxt "Description of the plugin"
+msgid "Stores each contact form as a custom post type edited with blocks, shows it inline or in a popup, submits it by AJAX and sends the result with wp_mail()."
+msgstr "各お問い合わせフォームをブロックで編集するカスタム投稿タイプとして保存し、インラインまたはポップアップで表示し、AJAX で送信して wp_mail() で結果を送ります。"
+
+#: effortless-custom-form-type.php
+msgctxt "Plugin Name of the plugin"
+msgid "EffortLess Custom Form Type"
+msgstr "EffortLess Custom Form Type"
+
+#: blocks/field/block.json
+msgctxt "block description"
+msgid "A form field: text, textarea, email, phone, URL, number, date, time, dropdown, radio buttons, checkboxes, file upload or hidden value."
+msgstr "フォームのフィールド: テキスト、テキストエリア、メール、電話、URL、数値、日付、時刻、ドロップダウン、ラジオボタン、チェックボックス、ファイルアップロード、非表示の値。"
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "Insert a reusable translated EffortLess form post."
+msgstr "再利用できる翻訳済みの EffortLess フォーム投稿を挿入します。"
+
+#: blocks/email-field/block.json
+msgctxt "block description"
+msgid "Required email field for an EffortLess form."
+msgstr "EffortLess フォームの必須メールフィールドです。"
+
+#: blocks/field-row/block.json
+msgctxt "block description"
+msgid "Responsive row for EffortLess form fields and buttons."
+msgstr "EffortLess フォームのフィールドとボタン用のレスポンシブな行です。"
+
+#: blocks/captcha/block.json
+msgctxt "block description"
+msgid "Simple server-verified arithmetic CAPTCHA for EffortLess forms."
+msgstr "EffortLess フォーム用の、サーバーで検証されるシンプルな計算式 CAPTCHA です。"
+
+#: blocks/submit-button/block.json
+msgctxt "block description"
+msgid "Submit button for an EffortLess form."
+msgstr "EffortLess フォームの送信ボタンです。"
+
+#: blocks/captcha/block.json
+msgctxt "block title"
+msgid "Arithmetic CAPTCHA"
+msgstr "計算式 CAPTCHA"
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "EffortLess Form"
+msgstr "EffortLess フォーム"
+
+#: blocks/email-field/block.json
+msgctxt "block title"
+msgid "Email Field"
+msgstr "メールフィールド"
+
+#: blocks/field/block.json
+msgctxt "block title"
+msgid "Form Field"
+msgstr "フォームフィールド"
+
+#: blocks/field-row/block.json
+msgctxt "block title"
+msgid "Form Row"
+msgstr "フォーム行"
+
+#: blocks/submit-button/block.json
+msgctxt "block title"
+msgid "Submit Button"
+msgstr "送信ボタン"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Checkboxes / consent"
+msgstr "チェックボックス / 同意"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Date"
+msgstr "日付"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Email (any)"
+msgstr "メール（任意）"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "File upload"
+msgstr "ファイルアップロード"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Hidden value"
+msgstr "非表示の値"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Message (textarea)"
+msgstr "メッセージ（テキストエリア）"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Number"
+msgstr "数値"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Phone"
+msgstr "電話"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Radio buttons"
+msgstr "ラジオボタン"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Text"
+msgstr "テキスト"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Time"
+msgstr "時刻"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Website URL"
+msgstr "ウェブサイト URL"

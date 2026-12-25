@@ -1,0 +1,731 @@
+# Translation of EffortLess Custom Form Type
+msgid ""
+msgstr ""
+"Project-Id-Version: EffortLess Custom Form Type 0.5.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/effortless-custom-form-type\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-10-20 00:00+0000\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: effortless-custom-form-type\n"
+
+#. translators: %d: number of saved entries.
+#: includes/class-elcft-custom-form-type.php:870
+msgid "%d saved entry."
+msgid_plural "%d saved entries."
+msgstr[0] "%d entrée enregistrée."
+msgstr[1] "%d entrées enregistrées."
+
+#: blocks/field/index.js:104
+msgid "(no label)"
+msgstr "(sans libellé)"
+
+#: blocks/form/index.js:97
+msgid "0 keeps the popup open. The form stays locked after a successful submission."
+msgstr "0 laisse la popup ouverte. Le formulaire reste verrouillé après un envoi réussi."
+
+#: blocks/email-field/index.js:30
+msgid "Accessible label"
+msgstr "Libellé accessible"
+
+#: includes/class-elcft-entries.php:140
+msgid "Actions"
+msgstr "Actions"
+
+#: includes/class-elcft-custom-form-type.php:60
+msgid "Add Form"
+msgstr "Ajouter un formulaire"
+
+#: includes/class-elcft-custom-form-type.php:61
+msgid "Add New Form"
+msgstr "Ajouter un nouveau formulaire"
+
+#: includes/class-elcft-entries.php:284
+msgid "All forms"
+msgstr "Tous les formulaires"
+
+#: includes/class-elcft-custom-form-type.php:563 includes/class-elcft-custom-form-type.php:582 includes/class-elcft-custom-form-type.php:602
+msgid "Answer"
+msgstr "Réponse"
+
+#: blocks/captcha/index.js:39
+msgid "Answer placeholder"
+msgstr "Texte d’exemple de la réponse"
+
+#: includes/class-elcft-custom-form-type.php:925
+msgid "Auto-reply message"
+msgstr "Message de la réponse automatique"
+
+#: includes/class-elcft-custom-form-type.php:921
+msgid "Auto-reply subject"
+msgstr "Objet de la réponse automatique"
+
+#: blocks/submit-button/index.js:30
+msgid "Button text"
+msgstr "Texte du bouton"
+
+#: blocks/captcha/index.js:26
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: blocks/field/index.js:21
+msgid "Checkboxes / consent"
+msgstr "Cases à cocher / consentement"
+
+#: blocks/form/index.js:125
+msgid "Choose the form to display"
+msgstr "Choisissez le formulaire à afficher"
+
+#: includes/class-elcft-custom-form-type.php:331
+msgid "Close"
+msgstr "Fermer"
+
+#: blocks/form/index.js:96
+msgid "Close after success (seconds)"
+msgstr "Fermer après l’envoi réussi (secondes)"
+
+#: includes/class-elcft-entries.php:197
+msgid "Could not be sent. The entry was saved."
+msgstr "N’a pas pu être envoyé. L’entrée a été enregistrée."
+
+#: blocks/field/index.js:17 includes/class-elcft-entries.php:169 includes/class-elcft-entries.php:215
+msgid "Date"
+msgstr "Date"
+
+#. translators: %s: date and time.
+#: includes/class-elcft-custom-form-type.php:1219
+msgid "Date: %s\n"
+msgstr "Date : %s\n"
+
+#: blocks/field/index.js:89
+msgid "Default value"
+msgstr "Valeur par défaut"
+
+#: includes/class-elcft-entries.php:153
+msgid "Delete permanently"
+msgstr "Supprimer définitivement"
+
+#: blocks/field/index.js:86
+msgid "Details"
+msgstr "Détails"
+
+#: blocks/field/index.js:19
+msgid "Dropdown"
+msgstr "Liste déroulante"
+
+#: includes/class-elcft-custom-form-type.php:62
+msgid "Edit Form"
+msgstr "Modifier le formulaire"
+
+#: includes/class-elcft-custom-form-type.php:121
+msgid "EffortLess"
+msgstr "EffortLess"
+
+#: blocks/form/index.js:111 blocks/form/index.js:115 blocks/form/index.js:121
+msgid "EffortLess Form"
+msgstr "Formulaire EffortLess"
+
+#: blocks/field/index.js:13 includes/class-elcft-entries.php:214
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-elcft-custom-form-type.php:516 includes/class-elcft-fields.php:195 includes/class-elcft-fields.php:237
+msgid "Email address"
+msgstr "Adresse e-mail"
+
+#: blocks/email-field/index.js:26
+msgid "Email field"
+msgstr "Champ e-mail"
+
+#: includes/class-elcft-custom-form-type.php:853
+msgid "Email subject"
+msgstr "Objet de l’e-mail"
+
+#: includes/class-elcft-entries.php:65 includes/class-elcft-entries.php:70
+msgid "Entries"
+msgstr "Entrées"
+
+#: includes/class-elcft-entries.php:66 includes/class-elcft-entries.php:67 includes/class-elcft-entries.php:212
+msgid "Entry"
+msgstr "Entrée"
+
+#: includes/class-elcft-custom-form-type.php:886 includes/class-elcft-entries.php:293
+msgid "Export CSV"
+msgstr "Exporter en CSV"
+
+#: includes/class-elcft-custom-form-type.php:1305
+msgid "Fallback shortcode"
+msgstr "Shortcode de secours"
+
+#: blocks/field/index.js:73
+msgid "Field"
+msgstr "Champ"
+
+#: blocks/field/index.js:77
+msgid "Field key"
+msgstr "Clé du champ"
+
+#: includes/class-elcft-custom-form-type.php:857
+msgid "Field values can be inserted with {field_name}."
+msgstr "Les valeurs des champs peuvent être insérées avec {field_name}."
+
+#: blocks/field/index.js:22
+msgid "File upload"
+msgstr "Envoi de fichier"
+
+#: includes/class-elcft-entries.php:283
+msgid "Filter by form"
+msgstr "Filtrer par formulaire"
+
+#: blocks/form/index.js:67 includes/class-elcft-custom-form-type.php:59 includes/class-elcft-entries.php:168 includes/class-elcft-entries.php:213
+msgid "Form"
+msgstr "Formulaire"
+
+#: includes/class-elcft-custom-form-type.php:812
+msgid "Form delivery"
+msgstr "Envoi du formulaire"
+
+#: includes/class-elcft-entries.php:475 includes/class-elcft-entries.php:505 includes/class-elcft-entries.php:525
+msgid "Form entries"
+msgstr "Entrées de formulaire"
+
+#: includes/class-elcft-custom-form-type.php:289 includes/class-elcft-custom-form-type.php:1045
+msgid "Form not found."
+msgstr "Formulaire introuvable."
+
+#: blocks/form/index.js:63
+msgid "Form settings"
+msgstr "Réglages du formulaire"
+
+#. translators: %s: form title.
+#: includes/class-elcft-custom-form-type.php:1206
+msgid ""
+"Form: %s\n"
+"\n"
+msgstr ""
+"Formulaire : %s\n"
+"\n"
+
+#: includes/class-elcft-custom-form-type.php:58 includes/class-elcft-custom-form-type.php:68
+msgid "Forms"
+msgstr "Formulaires"
+
+#: blocks/field/index.js:81
+msgid "Full"
+msgstr "Pleine largeur"
+
+#: includes/class-elcft-custom-form-type.php:940
+msgid "Gutenberg:"
+msgstr "Gutenberg :"
+
+#: blocks/field/index.js:81
+msgid "Half (two columns)"
+msgstr "Moitié (deux colonnes)"
+
+#: blocks/field/index.js:91
+msgid "Help text"
+msgstr "Texte d’aide"
+
+#: blocks/field/index.js:23
+msgid "Hidden value"
+msgstr "Valeur masquée"
+
+#: blocks/field/index.js:108
+msgid "Hidden value:"
+msgstr "Valeur masquée :"
+
+#: includes/class-elcft-custom-form-type.php:814
+msgid "How to use"
+msgstr "Mode d’emploi"
+
+#: blocks/form/index.js:136
+msgid "Inline"
+msgstr "Intégré"
+
+#: includes/class-elcft-custom-form-type.php:941
+msgid "Insert the “EffortLess Form” block on a page and choose this form."
+msgstr "Insérez le bloc « Formulaire EffortLess » dans une page et choisissez ce formulaire."
+
+#: includes/class-elcft-custom-form-type.php:942
+msgid "Inside this form post, add Form Field blocks (text, email, phone, message, choices, file upload and more), then a Submit Button. An Arithmetic CAPTCHA block is optional."
+msgstr "Dans ce contenu de formulaire, ajoutez des blocs Champ de formulaire (texte, e-mail, téléphone, message, choix, envoi de fichier, etc.), puis un bouton d’envoi. Le bloc CAPTCHA arithmétique est facultatif."
+
+#: blocks/field/index.js:76 blocks/captcha/index.js:30
+msgid "Label"
+msgstr "Libellé"
+
+#. translators: %s: locale code.
+#: includes/class-elcft-custom-form-type.php:1209
+msgid "Language: %s\n"
+msgstr "Langue : %s\n"
+
+#: blocks/form/index.js:87
+msgid "Leave empty to use the translated form excerpt."
+msgstr "Laissez vide pour utiliser l’extrait traduit du formulaire."
+
+#: blocks/field/index.js:99
+msgid "Maximum"
+msgstr "Maximum"
+
+#: blocks/field/index.js:95
+msgid "Maximum length (0 = default)"
+msgstr "Longueur maximale (0 = par défaut)"
+
+#: blocks/field/index.js:12
+msgid "Message (textarea)"
+msgstr "Message (zone de texte)"
+
+#: includes/class-elcft-custom-form-type.php:813
+msgid "Messages and auto-reply"
+msgstr "Messages et réponse automatique"
+
+#: blocks/field/index.js:97
+msgid "Minimum"
+msgstr "Minimum"
+
+#: includes/class-elcft-custom-form-type.php:63
+msgid "New Form"
+msgstr "Nouveau formulaire"
+
+#: includes/class-elcft-custom-form-type.php:854
+msgid "New form submission"
+msgstr "Nouvel envoi de formulaire"
+
+#. translators: %s: form title
+#: includes/class-elcft-custom-form-type.php:1199
+msgid "New form submission: %s"
+msgstr "Nouvel envoi de formulaire : %s"
+
+#. translators: %s: site name.
+#: includes/class-elcft-custom-form-type.php:1204
+msgid ""
+"New submission from %s\n"
+"\n"
+msgstr ""
+"Nouvel envoi depuis %s\n"
+"\n"
+
+#: includes/class-elcft-entries.php:69
+msgid "No entries found."
+msgstr "Aucune entrée trouvée."
+
+#: includes/class-elcft-custom-form-type.php:67
+msgid "No forms found in Trash."
+msgstr "Aucun formulaire trouvé dans la corbeille."
+
+#: includes/class-elcft-custom-form-type.php:66
+msgid "No forms found."
+msgstr "Aucun formulaire trouvé."
+
+#: blocks/form/index.js:116
+msgid "No published forms were found. Create a Form post first."
+msgstr "Aucun formulaire publié n’a été trouvé. Créez d’abord un contenu Formulaire."
+
+#: includes/class-elcft-entries.php:197
+msgid "Notification email"
+msgstr "E-mail de notification"
+
+#: blocks/field/index.js:16
+msgid "Number"
+msgstr "Nombre"
+
+#: blocks/field/index.js:93
+msgid "One per line. Use value|Label to show a different text. A checkbox without options is a single consent box."
+msgstr "Une par ligne. Utilisez valeur|Libellé pour afficher un texte différent. Une case à cocher sans options est une simple case de consentement."
+
+#: blocks/form/index.js:77
+msgid "Open as popup"
+msgstr "Ouvrir en popup"
+
+#: includes/class-elcft-custom-form-type.php:307
+msgid "Open form"
+msgstr "Ouvrir le formulaire"
+
+#: blocks/field/index.js:93
+msgid "Options"
+msgstr "Options"
+
+#: blocks/field/index.js:14
+msgid "Phone"
+msgstr "Téléphone"
+
+#: blocks/field/index.js:87 blocks/email-field/index.js:39
+msgid "Placeholder"
+msgstr "Texte d’exemple"
+
+#: includes/class-elcft-custom-form-type.php:928
+msgid "Placeholders: {field_name} for any field key, {all_fields} for a summary of the submission, {form} and {site}."
+msgstr "Variables : {field_name} pour n’importe quelle clé de champ, {all_fields} pour un récapitulatif de l’envoi, {form} et {site}."
+
+#: includes/class-elcft-custom-form-type.php:1126
+msgid "Please wait a moment before submitting again."
+msgstr "Veuillez patienter un instant avant de renvoyer."
+
+#: blocks/form/index.js:136
+msgid "Popup"
+msgstr "Popup"
+
+#: blocks/field/index.js:20
+msgid "Radio buttons"
+msgstr "Boutons radio"
+
+#: includes/class-elcft-custom-form-type.php:846
+msgid "Recipient email"
+msgstr "E-mail du destinataire"
+
+#: includes/class-elcft-custom-form-type.php:909
+msgid "Redirect after success (optional)"
+msgstr "Redirection après réussite (facultatif)"
+
+#: blocks/field/index.js:79 blocks/email-field/index.js:48
+msgid "Required"
+msgstr "Obligatoire"
+
+#: includes/class-elcft-custom-form-type.php:75
+msgid "Reusable translatable custom forms rendered with a shortcode."
+msgstr "Formulaires personnalisés réutilisables et traduisibles, affichés avec un shortcode."
+
+#: includes/class-elcft-custom-form-type.php:862
+msgid "Save submissions in the database (Forms > Entries)"
+msgstr "Enregistrer les envois dans la base de données (Formulaires > Entrées)"
+
+#: includes/class-elcft-custom-form-type.php:65
+msgid "Search Forms"
+msgstr "Rechercher des formulaires"
+
+#: includes/class-elcft-entries.php:68
+msgid "Search entries"
+msgstr "Rechercher des entrées"
+
+#: includes/class-elcft-custom-form-type.php:559 includes/class-elcft-custom-form-type.php:581 includes/class-elcft-custom-form-type.php:601
+msgid "Security check"
+msgstr "Vérification de sécurité"
+
+#: includes/class-elcft-custom-form-type.php:1050
+msgid "Security check failed. Please refresh the page."
+msgstr "La vérification de sécurité a échoué. Veuillez actualiser la page."
+
+#: blocks/form/index.js:36
+msgid "Select a form…"
+msgstr "Sélectionnez un formulaire…"
+
+#: blocks/form/index.js:135
+msgid "Selected:"
+msgstr "Sélectionné :"
+
+#: blocks/field/index.js:112 includes/class-elcft-fields.php:301
+msgid "Select…"
+msgstr "Sélectionner…"
+
+#: includes/class-elcft-custom-form-type.php:916
+msgid "Send an auto-reply to the visitor"
+msgstr "Envoyer une réponse automatique au visiteur"
+
+#: includes/class-elcft-custom-form-type.php:254
+msgid "Sending…"
+msgstr "Envoi en cours…"
+
+#: includes/class-elcft-entries.php:193
+msgid "Sent from"
+msgstr "Envoyé depuis"
+
+#: includes/class-elcft-custom-form-type.php:919
+msgid "Sent to the first Email field of the form, only when the visitor filled it in. Off by default."
+msgstr "Envoyée au premier champ e-mail du formulaire, uniquement si le visiteur l’a rempli. Désactivée par défaut."
+
+#: includes/class-elcft-custom-form-type.php:255
+msgid "Sent ✓"
+msgstr "Envoyé ✓"
+
+#: includes/class-elcft-custom-form-type.php:850
+msgid "Separate several addresses with commas. Leave empty to use this site’s administrator email."
+msgstr "Séparez plusieurs adresses par des virgules. Laissez vide pour utiliser l’e-mail de l’administrateur du site."
+
+#: includes/class-elcft-custom-form-type.php:944
+msgid "Shortcode fallback:"
+msgstr "Shortcode de secours :"
+
+#. translators: %d: site ID.
+#: includes/class-elcft-custom-form-type.php:1211
+msgid "Site ID: %d\n"
+msgstr "ID du site : %d\n"
+
+#. translators: %s: site URL.
+#: includes/class-elcft-custom-form-type.php:1213
+msgid "Site: %s\n"
+msgstr "Site : %s\n"
+
+#: includes/class-elcft-custom-form-type.php:253
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s’est produite. Veuillez réessayer."
+
+#. translators: %s: page URL.
+#: includes/class-elcft-custom-form-type.php:1216
+msgid "Source: %s\n"
+msgstr "Source : %s\n"
+
+#: includes/class-elcft-entries.php:139
+msgid "Submission"
+msgstr "Envoi"
+
+#: blocks/submit-button/index.js:54 includes/class-elcft-custom-form-type.php:790
+msgid "Submit"
+msgstr "Envoyer"
+
+#: blocks/submit-button/index.js:26
+msgid "Submit button"
+msgstr "Bouton d’envoi"
+
+#: includes/class-elcft-custom-form-type.php:905
+msgid "Success message"
+msgstr "Message de réussite"
+
+#: blocks/field/index.js:11
+msgid "Text"
+msgstr "Texte"
+
+#: includes/class-elcft-custom-form-type.php:906 includes/class-elcft-custom-form-type.php:1055
+msgid "Thank you. Your submission was received."
+msgstr "Merci. Votre envoi a bien été reçu."
+
+#: includes/class-elcft-custom-form-type.php:1260
+msgid "The message could not be sent. Please try again."
+msgstr "Le message n’a pas pu être envoyé. Veuillez réessayer."
+
+#: includes/class-elcft-custom-form-type.php:1069
+msgid "The security answer is incorrect. Please try again."
+msgstr "La réponse de sécurité est incorrecte. Veuillez réessayer."
+
+#: includes/class-elcft-custom-form-type.php:1038
+msgid "The upload is too large. Please send a smaller file."
+msgstr "L’envoi est trop volumineux. Veuillez envoyer un fichier plus petit."
+
+#: includes/class-elcft-custom-form-type.php:1075
+msgid "This form has no fields."
+msgstr "Ce formulaire n’a aucun champ."
+
+#: blocks/field/index.js:18
+msgid "Time"
+msgstr "Heure"
+
+#: blocks/form/index.js:86
+msgid "Trigger label override"
+msgstr "Libellé du bouton d’ouverture (remplacement)"
+
+#: blocks/field/index.js:74
+msgid "Type"
+msgstr "Type"
+
+#: blocks/field/index.js:77
+msgid "Unique within the form. Letters, numbers and underscores. Used in emails as {key}."
+msgstr "Unique dans le formulaire. Lettres, chiffres et tirets bas. Utilisée dans les e-mails sous la forme {key}."
+
+#: blocks/field/index.js:89
+msgid "Value"
+msgstr "Valeur"
+
+#: includes/class-elcft-custom-form-type.php:884
+msgid "View"
+msgstr "Voir"
+
+#: includes/class-elcft-custom-form-type.php:64
+msgid "View Form"
+msgstr "Voir le formulaire"
+
+#. translators: %s: form title.
+#: includes/class-elcft-custom-form-type.php:1271
+msgid "We received your message: %s"
+msgstr "Nous avons bien reçu votre message : %s"
+
+#: includes/class-elcft-custom-form-type.php:353
+msgid "Website"
+msgstr "Site web"
+
+#: blocks/field/index.js:15
+msgid "Website URL"
+msgstr "URL du site web"
+
+#: blocks/field/index.js:81
+msgid "Width"
+msgstr "Largeur"
+
+#: includes/class-elcft-fields.php:643
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/class-elcft-entries.php:372
+msgid "You are not allowed to export entries."
+msgstr "Vous n’êtes pas autorisé à exporter les entrées."
+
+#: blocks/form/index.js:137
+msgid "close:"
+msgstr "fermeture :"
+
+#. translators: %s: maximum size such as 5 MB.
+#: includes/class-elcft-fields.php:538
+msgid "the file is larger than %s."
+msgstr "le fichier dépasse %s."
+
+#: includes/class-elcft-fields.php:525
+msgid "the file is too large for this server."
+msgstr "le fichier est trop volumineux pour ce serveur."
+
+#: includes/class-elcft-fields.php:529 includes/class-elcft-fields.php:533
+msgid "the upload failed."
+msgstr "l’envoi a échoué."
+
+#: includes/class-elcft-fields.php:545
+msgid "this file type is not allowed."
+msgstr "ce type de fichier n’est pas autorisé."
+
+#. translators: 1: field label, 2: character limit.
+#: includes/class-elcft-fields.php:448
+msgid "“%1$s” must be at most %2$d characters."
+msgstr "« %1$s » doit comporter au plus %2$d caractères."
+
+#. translators: %s: field label.
+#: includes/class-elcft-fields.php:399
+msgid "“%s” is not valid."
+msgstr "« %s » n’est pas valide."
+
+#. translators: %s: field label.
+#: includes/class-elcft-fields.php:323 includes/class-elcft-fields.php:397
+msgid "“%s” is required."
+msgstr "« %s » est obligatoire."
+
+#: effortless-custom-form-type.php
+msgctxt "Description of the plugin"
+msgid "Stores each contact form as a custom post type edited with blocks, shows it inline or in a popup, submits it by AJAX and sends the result with wp_mail()."
+msgstr "Enregistre chaque formulaire de contact comme un type de contenu personnalisé modifiable avec des blocs, l’affiche dans la page ou en popup, l’envoie par AJAX et transmet le résultat avec wp_mail()."
+
+#: effortless-custom-form-type.php
+msgctxt "Plugin Name of the plugin"
+msgid "EffortLess Custom Form Type"
+msgstr "EffortLess Custom Form Type"
+
+#: blocks/field/block.json
+msgctxt "block description"
+msgid "A form field: text, textarea, email, phone, URL, number, date, time, dropdown, radio buttons, checkboxes, file upload or hidden value."
+msgstr "Un champ de formulaire : texte, zone de texte, e-mail, téléphone, URL, nombre, date, heure, liste déroulante, boutons radio, cases à cocher, envoi de fichier ou valeur masquée."
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "Insert a reusable translated EffortLess form post."
+msgstr "Insère un contenu de formulaire EffortLess réutilisable et traduit."
+
+#: blocks/email-field/block.json
+msgctxt "block description"
+msgid "Required email field for an EffortLess form."
+msgstr "Champ e-mail obligatoire pour un formulaire EffortLess."
+
+#: blocks/field-row/block.json
+msgctxt "block description"
+msgid "Responsive row for EffortLess form fields and buttons."
+msgstr "Ligne adaptative pour les champs et boutons d’un formulaire EffortLess."
+
+#: blocks/captcha/block.json
+msgctxt "block description"
+msgid "Simple server-verified arithmetic CAPTCHA for EffortLess forms."
+msgstr "CAPTCHA arithmétique simple, vérifié côté serveur, pour les formulaires EffortLess."
+
+#: blocks/submit-button/block.json
+msgctxt "block description"
+msgid "Submit button for an EffortLess form."
+msgstr "Bouton d’envoi pour un formulaire EffortLess."
+
+#: blocks/captcha/block.json
+msgctxt "block title"
+msgid "Arithmetic CAPTCHA"
+msgstr "CAPTCHA arithmétique"
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "EffortLess Form"
+msgstr "Formulaire EffortLess"
+
+#: blocks/email-field/block.json
+msgctxt "block title"
+msgid "Email Field"
+msgstr "Champ e-mail"
+
+#: blocks/field/block.json
+msgctxt "block title"
+msgid "Form Field"
+msgstr "Champ de formulaire"
+
+#: blocks/field-row/block.json
+msgctxt "block title"
+msgid "Form Row"
+msgstr "Ligne de formulaire"
+
+#: blocks/submit-button/block.json
+msgctxt "block title"
+msgid "Submit Button"
+msgstr "Bouton d’envoi"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Checkboxes / consent"
+msgstr "Cases à cocher / consentement"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Date"
+msgstr "Date"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Dropdown"
+msgstr "Liste déroulante"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Email (any)"
+msgstr "E-mail (quelconque)"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "File upload"
+msgstr "Envoi de fichier"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Hidden value"
+msgstr "Valeur masquée"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Message (textarea)"
+msgstr "Message (zone de texte)"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Number"
+msgstr "Nombre"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Phone"
+msgstr "Téléphone"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Radio buttons"
+msgstr "Boutons radio"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Text"
+msgstr "Texte"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Time"
+msgstr "Heure"
+
+#: blocks/field/block.json
+msgctxt "block variation title"
+msgid "Website URL"
+msgstr "URL du site web"

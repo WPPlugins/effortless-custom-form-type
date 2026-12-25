@@ -164,11 +164,12 @@ final class ELCFT_Custom_Form_Type {
 		);
 		register_block_type( $blocks . 'submit-button' );
 
-		// Editor strings come from the translate.wordpress.org language pack.
+		// Editor strings come from the language pack, or from the bundled files when none is installed.
 		foreach ( array( 'field', 'field-row', 'email-field', 'captcha', 'form', 'submit-button' ) as $block ) {
 			wp_set_script_translations(
 				generate_block_asset_handle( 'elcft/' . $block, 'editorScript' ),
-				'effortless-custom-form-type'
+				'effortless-custom-form-type',
+				plugin_dir_path( ELCFT_FILE ) . 'languages'
 			);
 		}
 	}
